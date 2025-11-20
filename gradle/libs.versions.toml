@@ -15,6 +15,7 @@ kotlin = "1.9.23"
 material = "1.11.0"
 mapsktx = "5.0.0"
 mapsecrets = "2.0.1"
+truth = "1.4.5"
 
 [libraries]
 android-gradle-plugin = { module = "com.android.tools.build:gradle", version.ref = "agp" }
@@ -42,6 +43,7 @@ maps-ktx-utils = { module = "com.google.maps.android:maps-utils-ktx", version.re
 maps-secrets-plugin = { module = "com.google.android.libraries.mapsplatform.secrets-gradle-plugin:secrets-gradle-plugin", version.ref = "mapsecrets" }
 material = { module = "com.google.android.material:material", version.ref = "material" }
 test-junit = { module = "junit:junit", version.ref = "junit" }
+truth = { module = "com.google.truth:truth", version.ref = "truth" }
 
 [plugins]
 dokka = { id = "org.jetbrains.dokka", version.ref = "dokka" }
